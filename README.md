@@ -37,6 +37,32 @@ La URL del API se cambia con la variable de entorno `SALES_API_URL`; por defecto
 
 Los temas claro y oscuro siguen el modo del sistema operativo. También se cambian en **⋮ → Settings**.
 
+## Evidencia de funcionamiento
+
+Capturas de la web app corriendo junto con el [API](https://github.com/robfarfan/predict_future_sales_api). Las predicciones de los modales las respondió el API.
+
+**Dashboard.** KPIs, filtros y gráficas de las ventas históricas.
+
+![Dashboard](docs/capturas/dashboard_claro.png)
+
+**Predicción de una combinación.** Se elige la tienda, el producto y el mes; el historial y el precio se calculan de los datos y se pueden editar.
+
+![Predicción de una combinación](docs/capturas/prediccion_una_claro.png)
+
+**Resultado de una combinación.** Unidades estimadas, el par consultado, la fecha y hora y el `uuid` que devuelve el API.
+
+![Modal de una combinación](docs/capturas/modal_una_claro.png)
+
+**Predicción de varias combinaciones.** Una columna por par (hasta 8), con los botones − y + para quitar o agregar.
+
+![Predicción de varias combinaciones](docs/capturas/prediccion_varias_claro.png)
+
+**Resultado de varias combinaciones.** Una fila por par, en una sola llamada por lote al API.
+
+![Modal de varias combinaciones](docs/capturas/modal_varias_claro.png)
+
+Las mismas pantallas en tema oscuro, y el dashboard filtrado, están en [`docs/capturas/`](docs/capturas/).
+
 ## Datos
 
 `sales_train.csv` (~95 MB) no se sube al repositorio. `data/` tiene una versión agregada de 6.8 MB:
