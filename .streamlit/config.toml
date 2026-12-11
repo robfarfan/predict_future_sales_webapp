@@ -1,0 +1,51 @@
+# Configuración de Streamlit para la web app.
+#
+# Tema institucional de la Universidad Galileo: dorado y negro, tomados
+# del logo. El dorado del logo (#B0945C) tiene 2.9:1 de contraste sobre
+# blanco; por eso el acento del tema claro es un dorado más oscuro
+# (#9A7B3F, 4.0:1), y el del tema oscuro, uno más claro (#C9A96A).
+#
+# Hay dos temas: la app sigue el modo del sistema operativo y el usuario
+# puede cambiarlo en el menú ⋮ → Settings.
+
+[browser]
+# No envía estadísticas de uso a Streamlit.
+gatherUsageStats = false
+
+[theme]
+baseRadius = "0.6rem"
+showSidebarBorder = false
+metricValueFontWeight = 600
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+
+[theme.light]
+primaryColor = "#9A7B3F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1E8"
+textColor = "#1A1A1A"
+borderColor = "#E3DCCB"
+linkColor = "#7A5F2C"
+chartCategoricalColors = ["#9A7B3F"]
+
+[theme.light.sidebar]
+backgroundColor = "#111111"
+secondaryBackgroundColor = "#262219"
+textColor = "#F2EDE3"
+primaryColor = "#C9A96A"
+borderColor = "#3A3426"
+
+[theme.dark]
+primaryColor = "#C9A96A"
+backgroundColor = "#141414"
+secondaryBackgroundColor = "#221F18"
+textColor = "#F2EDE3"
+borderColor = "#3A3426"
+linkColor = "#D4B67A"
+chartCategoricalColors = ["#9A7B3F"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0B0B0B"
+secondaryBackgroundColor = "#221F18"
+textColor = "#F2EDE3"
+primaryColor = "#C9A96A"
+borderColor = "#3A3426"

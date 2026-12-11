@@ -1,0 +1,10 @@
+[project]
+name = "predict_future_sales_webapp"
+version = "1.0.0"
+description = "Dashboard y predicción de ventas por tienda y producto."
+requires-python = "~=3.11.0"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
